@@ -1,4 +1,3 @@
-"""Actual local Ollama calls only. Results are append-only and resumable."""
 import argparse
 import csv
 import hashlib
