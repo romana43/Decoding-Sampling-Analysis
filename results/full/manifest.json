@@ -1,0 +1,31 @@
+{
+  "mode": "full",
+  "source": "ollama_local_http",
+  "signature": "5967dbccc16ab664906c3b65f99e2a0b52c469f808b0e6cb322037c69e4801a5",
+  "models": {
+    "llama3.2:1b": {
+      "digest": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878",
+      "size": 1321098329
+    },
+    "qwen2.5:1.5b": {
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+      "size": 986061892
+    }
+  },
+  "ollama_version": "0.40.22",
+  "python": "3.14.6",
+  "os": "Windows-10-10.0.18363-SP0",
+  "cpu": "Intel64 Family 6 Model 78 Stepping 3, GenuineIntel",
+  "fixed_options": {
+    "num_predict": 200,
+    "num_ctx": 2048,
+    "repeat_penalty": 1.1,
+    "min_p": 0.0
+  },
+  "seed_base": 4200,
+  "planned_runs": 1800,
+  "started_utc": "2026-12-30T10:14:15+00:00",
+  "status": "complete",
+  "completed_runs": 1800,
+  "completed_utc": "2026-12-30T12:23:01+00:00"
+}
