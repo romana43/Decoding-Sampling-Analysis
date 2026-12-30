@@ -26,7 +26,7 @@ Measure how Temperature, Top-K and Top-P affect **determinism, hallucination and
 | Top-P | 0.1, 0.5, 0.9, 1.0 | T=0.8, K=40 |
 | Interaction | T=0.2/1.2 × P=0.3/1.0 | K=40 |
 
-Three sweeps share the same baseline; it is generated only once. 15 unique settings × 12 prompts × 5 repeats × 2 models = **1,800 generations**.
+Three sweeps share the same baseline, it is generated only once. 15 unique settings × 12 prompts × 5 repeats × 2 models = **1,800 generations**.
 
 - Three open prompts, three factual questions, two deliberately false-premise questions, four structured formats.
 - Fixed options: 200 output tokens, 2048 context, repeat penalty 1.1, min-p 0.
@@ -73,7 +73,7 @@ Quick results are separate and should not be used as final results.
 .\.venv\Scripts\python.exe make_examples.py
 ```
 
-Runtime depends on CPU/model/output length; use the quick results to estimate. Keep the laptop plugged in and awake. A successful row is saved immediately. If interrupted or an error occurs, repeat the SAME command to resume. Do not change prompts, settings, models or Ollama version mid-run. For a fresh, separate run:
+For a fresh, separate run:
 
 ```powershell
 .\.venv\Scripts\python.exe benchmark.py --run-dir results/run2
@@ -126,8 +126,6 @@ Add `--same-seed` to test identical-seed runs. Top-K and Top-P can be specified 
 
 ## 6. Report and submission
 
-Make your own PDF using actual measured results, or generate a starting report after the full benchmark. Replace the arguments with your genuine details.
-
 ```powershell
 .\.venv\Scripts\python.exe make_report.py --student "YOUR NAME" --roll "YOUR ROLL NO" --repo "YOUR GITHUB REPOSITORY URL"
 ```
@@ -148,8 +146,6 @@ git add results/full report
 git commit -m "Add local benchmark evidence and report"
 ```
 
-Create your GitHub repository, add your actual remote URL, and push your own commits. Do not upload someone else's raw results as your own.
-
 ## 7. Limitations
 
-Exact-answer fact scoring is conservative; it may penalize correct additional prose. Fake-question classification is heuristic and manual review is advised. Text similarity is **not semantic similarity**. The prompt bank is limited; no general model ranking or universal causation follows. The fixed setting grid is not a full factorial study. The report reflects stored local records; student ownership and live execution require actual laptop demonstration.
+Exact-answer fact scoring is conservative; it may penalize correct additional prose. Fake-question classification is heuristic and manual review is advised. Text similarity is **not semantic similarity**. The prompt bank is limited; no general model ranking or universal causation follows. The fixed setting grid is not a full factorial study.
