@@ -1,8 +1,3 @@
-"""Generate extra publication-ready model comparisons from a completed local run.
-
-Place this file beside analyze.py and run it with the project's Python.
-No new inference calls are made; original responses are not modified.
-"""
 import argparse
 from pathlib import Path
 from statistics import mean
