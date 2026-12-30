@@ -1,4 +1,3 @@
-"""Generate a PDF from a COMPLETE full local benchmark, never from mock/quick data."""
 import argparse
 from pathlib import Path
 from xml.sax.saxutils import escape
