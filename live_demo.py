@@ -1,4 +1,3 @@
-"""Interactive real local demonstration of repeated answers (not benchmark data)."""
 import argparse
 import config
 from benchmark import check_models, ask
