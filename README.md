@@ -15,9 +15,7 @@ Measure how Temperature, Top-K and Top-P affect **determinism, hallucination and
 | `llama3.2:1b` | Llama 3.2, ~1B parameters | Lightweight local model |
 | `qwen2.5:1.5b` | Qwen 2.5, ~1.5B parameters | Different model family, comparable scale |
 
-Small models are practical for CPU-only laptops; architecture, training and size are confounded, so differences cannot be attributed purely to architecture.
-
-**Libraries:** Python standard library (urllib HTTP client, csv, json, hashlib, statistics, difflib, unittest), Matplotlib for charts, ReportLab for PDF. Ollama is the actual local inference runtime. No cloud LLM service is used.
+**Libraries:** Python standard library (urllib HTTP client, csv, json, hashlib, statistics, difflib, unittest), Matplotlib for charts. Ollama is the actual local inference runtime. No cloud LLM service is used.
 
 ## 2. Experiment design
 
