@@ -1,4 +1,3 @@
-"""Concise Markdown results with selected original responses; all records stay in CSV."""
 import argparse
 import html
 import re
