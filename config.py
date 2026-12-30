@@ -1,5 +1,5 @@
-"""
-Experiment configuration: models, decoding settings and the fixed prompt set.
+""" 
+Experiment configuration: models, decoding settings and the fixed prompt set
 
 Edit this file to change models, settings or prompts. benchmark.py and
 analyze.py both read from here, so they always stay in sync.
