@@ -2,9 +2,9 @@
  2025-MS-AI-05__Aqsa Ilyas  
  2025-MS-AI-28__Romana Afzal
 
-# Project 1 — Decoding Parameter & Sampling Analysis
+# Project — Decoding Parameter & Sampling Analysis
 
-Local LLM benchmark for the Special Topics in AI course. This improved implementation preserves the second project's two models and 15-setting design, while strengthening the prompt ground truth, evaluation, reproducibility and evidence. **No prior benchmark records or mock answers are included.** Collect your own results before submission.
+This project implements two models and 15-setting design, while strengthening the prompt ground truth, evaluation, reproducibility and evidence.
 
 ## 1. Objective
 
