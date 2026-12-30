@@ -1,4 +1,3 @@
-"""Score a complete local benchmark, export CSV summaries and figures."""
 import argparse
 import csv
 import json
