@@ -1,5 +1,3 @@
-"""Deterministic, transparent evaluation. Hallucination labels remain heuristic
-until a human reviewer verifies the actual response. No LLM judge is used."""
 import itertools
 import json
 import re
